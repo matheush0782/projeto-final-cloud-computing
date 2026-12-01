@@ -160,6 +160,14 @@ As validações de infraestrutura devem ser registradas separadamente, incluindo
 - A opção `--volumes` em procedimentos de remoção pode apagar dados persistentes. Não a utilize em PROD sem backup verificado e autorização da equipe.
 - Não envie ao GitHub senhas, tokens, chaves privadas, arquivos `.env`, `wp-config.php` ou backups com dados da aplicação.
 
+## Membros
+| Nome | Matrícula |
+|----------------|-----------|
+| Matheus Henrique | 01807287 |
+| Matheus Kastberg | 01816352 | 
+| Samuel Nikolas | 01786531 |
+| Vagner Henrique | 01813729 |
+| Mario Adriano | 01699703 |
 ---
 
 Projeto desenvolvido como atividade acadêmica da disciplina de **Cloud Computing — UNINASSAU**.
