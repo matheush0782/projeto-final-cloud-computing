@@ -1,6 +1,28 @@
 *.key
 *.env
 *.tar.gz
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Arquivos locais criados pelo macOS (não fazem parte do projeto)
+.DS_Store
+._*
 
 # Backups locais privados (não versionar)
 backup/
+
+# Certificados e arquivos locais da Fase 5
+/conf/tls/
+*.p12
+*.pfx
+*-key.pem
+*_key.pem
+*private*.pem
+
+# Dumps, backups e configurações privadas
+*.sql
+*.dump
+*.bak
+wp-config.php
